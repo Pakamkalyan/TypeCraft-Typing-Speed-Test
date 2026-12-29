@@ -1,0 +1,6 @@
+{
+  "name": "TypeCraft",
+  "description": "Master the Art of Typing — a modern, minimal typing speed test with live WPM, accuracy, streak tracking, leaderboard, and history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
